@@ -1,0 +1,54 @@
+{
+  "project": "Spam Mail Detector",
+  "selected_model": "LinearSVC",
+  "best_params": {
+    "model__C": 1.0,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "cross_validation": {
+    "folds": 5,
+    "cv_f1_macro_mean": 0.9566178409913911,
+    "cv_f1_macro_std": 0.01230596715445159,
+    "cv_accuracy_mean": 0.9818305084745763,
+    "cv_accuracy_std": 0.005027310848800208
+  },
+  "test_metrics": {
+    "test_accuracy": 0.9854651162790697,
+    "test_f1_macro": 0.9657472866673305,
+    "classification_report": {
+      "ham": {
+        "precision": 0.9879253567508233,
+        "recall": 0.995575221238938,
+        "f1-score": 0.9917355371900827,
+        "support": 904.0
+      },
+      "spam": {
+        "precision": 0.9669421487603306,
+        "recall": 0.9140625,
+        "f1-score": 0.9397590361445783,
+        "support": 128.0
+      },
+      "accuracy": 0.9854651162790697,
+      "macro avg": {
+        "precision": 0.977433752755577,
+        "recall": 0.954818860619469,
+        "f1-score": 0.9657472866673305,
+        "support": 1032.0
+      },
+      "weighted avg": {
+        "precision": 0.985322788317894,
+        "recall": 0.9854651162790697,
+        "f1-score": 0.9852888393859891,
+        "support": 1032.0
+      }
+    }
+  },
+  "data_split": {
+    "train_size": 4128,
+    "test_size": 1032,
+    "random_state": 42
+  }
+}

@@ -1,0 +1,4 @@
+model,cv_f1_macro_mean,cv_accuracy_mean,best_params
+LinearSVC,0.9566,0.9818,"{""model__C"": 1.0, ""tfidf__ngram_range"": [1, 2]}"
+MultinomialNB,0.9518,0.9804,"{""model__alpha"": 0.5, ""tfidf__min_df"": 2, ""tfidf__ngram_range"": [1, 1]}"
+LogisticRegression,0.9433,0.977,"{""model__C"": 5.0, ""tfidf__ngram_range"": [1, 2]}"
